@@ -6,6 +6,23 @@ Step 2: Join our Discord Chat: https://discord.gg/w7y8u5g
 
 Step 3: Download and install Qt5: https://www.qt.io/download-open-source/ 
 
+Windows:
+
+* Launch Installer
+* Next
+* Fill out form
+* Next
+* Choose an install location. C:\Qt is recommended
+* Under Qt\5.9.1 select: "MinGW 5.3.0 32bit" and "sources"
+* Under Tools select: "MinGW 5.3.0"
+* You can leave anything else checked or optionally uncheck the "msvc" options that might be pre-selected and most of the other preselected items like Qt Puechasing may be unselected if you are trying to save space.
+* Next
+* Agree
+* Next
+* Next
+* Install
+* wait.....
+
 **TODO** platform specific install instructions
 
 Step 4: Install git
