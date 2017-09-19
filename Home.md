@@ -32,7 +32,7 @@ We are using the BSD 3-clause license. This allows maximum freedom while protect
 * Languages: C# (primarily) and Javascript
 * 3D Modeling: Blender 3D
 * 2D Painting: .PSD file format (Photoshop/Krita/gimp/CSP)
-* Audio/Music: TBD
+* Audio/Music: TBD, one or more of: Audacity, Sony Acid Pro, Fruity Loops, Presonus Studio One
 
 ### Getting started
 
