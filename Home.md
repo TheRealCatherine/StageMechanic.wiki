@@ -88,6 +88,7 @@ If you are completely new to game development, graphic design, music production,
 * [Brackeys](https://www.youtube.com/user/Brackeys) - Fast-paced tutorial videos on getting started with Unity
 * [C# 6.0 Pocket Reference](https://www.amazon.com/6-0-Pocket-Reference-Instant-Programmers/dp/1491927410) - Pocket size reference book that gives an overview of the primary development language we are using.
 * [Effective C#](https://www.amazon.com/Effective-Covers-Content-Update-Program/dp/0672337878) - Prefer 3rd edition but 2nd edition is ok.
+* [Unit Testing in Unity](https://blogs.unity3d.com/2014/07/28/unit-testing-at-the-speed-of-light-with-unity-test-tools/)
 
 ### Music composition, recording, and production
 
