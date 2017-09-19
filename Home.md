@@ -93,6 +93,6 @@ If you are completely new to game development, graphic design, music production,
 ### Music composition, recording, and production
 
 * [Rocksmith 2014](https://rocksmith.ubisoft.com/rocksmith/en-us/home/) - The fastest way to learn guitar (including bass guitar)
-** [Catherine CDLC for Rocksmith 2014](http://customsforge.com/page/customsforge_rs_2014_cdlc.html/_/pc-enabled-rs-2014-cdlc/lost-r26278) - also search in "Ignition" on that site for Shoji Meguro, many Persona songs are available.
+* [Catherine CDLC for Rocksmith 2014](http://customsforge.com/page/customsforge_rs_2014_cdlc.html/_/pc-enabled-rs-2014-cdlc/lost-r26278) - also search in "Ignition" on that site for Shoji Meguro, many Persona songs are available.
 * [Yousician](http://yousician.com/) - Teaches guitar, bass, piano, and ukulele
 * [Studio One Prime](https://shop.presonus.com/products/studio-one-prods/Studio-One-3-Prime) - Free version of Presonus' excellent digital audio workstation
