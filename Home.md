@@ -1,4 +1,38 @@
-Step 0: Play the video game [Catherine](http://catherine.wikia.com/wiki/Catherine_Wiki), published by Atlus, at least enough to get the basic mechanics down.
+# Stage Mechanic
+
+## Scope of project
+
+We will be creating an application that allows one to practice portions of games such as Catherine, Robo5, and Pushmo outside of their respective games. Initial implementation will allow the user to test different solves for correctness but will not implement pressure elements such as time limits, score, move limits, etc. We are explicitly NOT designing a game, however. This is a tool for practicing a game outside of the game.
+
+Another aspect of this project will be a stage designer allowing the user to create the sections of stages they wish to practice.
+
+We will likely (TBD) have some degree of backstory/mythology associated with this project as well, though it is not intended to be story-based game (or any kind of game for that matter).
+
+We may include some original music to build/practice by as well. (TBD)
+
+## Target audences
+
+We will target both the amateur/casual player of Catherine, Robo5, and Pushmo looking for a more convenient way to practice individual parts of the game as well as professional/aspiring competitive and speedrun players looking to test times/results of different solves without the overhead associated with a full game.
+
+## Licensing
+
+This project is being developed as an Open Source project entirely by volunteers. The resulting application will be made freely available to users and all source code made free available to developers/artists/etc.
+
+We are using the BSD 3-clause license. This allows maximum freedom while protecting contributors. Essentially anyone is allowed to do whatever they want to with anything published as part of this project. However it is worth noting that portions of the project are being developed using Unity Personal and this may add certain restrictions on those wishing to profit commercially from certain parts of the project. If you are wanting to use a portion or all of this project in a commercial application or bundle please consult with proper legal authorities regarding mixing the BSD license with the Unity Personal license.
+
+## For Developers/Artists/Musicians
+
+### Tools/technologies used
+
+* Game Engine: Unity Personal 2017.1.1f1
+* Languages: C# (primarily) and Javascript
+* 3D Modeling: Blender 3D
+* 2D Painting: .PSD file format (Photoshop/Krita/gimp/CSP)
+* Audio/Music: TBD
+
+### Getting started
+
+Step 0: Play the video game [Catherine](http://catherine.wikia.com/wiki/Catherine_Wiki), published by Atlus, at least enough to get the basic mechanics down. Optionally play Robo5 and pushmo as well.
 
 Step 1: (Optional) Read [The Rapunzel Novel](http://fftranslations.atspace.co.uk/rapunzel/)
 
@@ -35,3 +69,12 @@ Step 6: Check out the source code
 &nbsp;&nbsp;Using Linux, Mac command line, or git bash on Windows
 
 &nbsp;&nbsp;&nbsp;&nbsp;git clone https://github.com/TheRealCatherine/StageMechanic.git
+
+### Resources
+
+If you are completely new to game development, graphic design, music production, etc. but are eager to contribute here are some resources to help get you started.
+
+* [Official Unity tutorials](https://unity3d.com/learn/tutorials) - Free tutorials developed by the makers of the game engine we are using.
+* [CGCookie](https://cgcookie.com/) - $21/mo, professionally developed courses on 3D modeling and game development using Blender 3D and Unity. Highly recommended.
+* [C# 6.0 Pocket Reference](https://www.amazon.com/6-0-Pocket-Reference-Instant-Programmers/dp/1491927410) - Pocket size reference book that gives an overview of the primary development language we are using.
+* [Effective C#](https://www.amazon.com/Effective-Covers-Content-Update-Program/dp/0672337878) - Prefer 3rd edition but 2nd edition is ok.
