@@ -33,4 +33,5 @@ Step 5: Make sure your video card drivers are up to date
 Step 6: Check out the source code
 
 &nbsp;&nbsp;Using Linux, Mac command line, or git bash on Windows
+
 &nbsp;&nbsp;&nbsp;&nbsp;git clone https://github.com/TheRealCatherine/StageMechanic.git
