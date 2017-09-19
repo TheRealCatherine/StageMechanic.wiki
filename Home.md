@@ -2,7 +2,7 @@
 
 ## Scope of project
 
-We are creating an application that allows one to practice portions of games such as Catherine, Robo5, and Pushmo outside of their respective games. Initial implementation will allow the user to test different solves for correctness but will not implement pressure elements such as time limits, score, move limits, etc. We are explicitly NOT designing a game, however. This is a tool for practicing a game outside of the game.
+We are creating an application that allows one to practice portions of games such as Catherine, Robo5, and Pushmo outside of their respective games. Initial implementation will allow the user to test different solves for correctness but will not implement pressure elements such as time limits, score, move limits, etc. We are explicitly NOT designing a game (even though some game elements may be included). This is a tool for practicing a game outside of the game.
 
 Another aspect of this project will be a stage designer allowing the user to create the sections of stages they wish to practice.
 
