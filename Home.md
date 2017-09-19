@@ -14,6 +14,10 @@ We may include some original music to build/practice by as well. (TBD)
 
 We will target both the amateur/casual player of Catherine, Robo5, and Pushmo looking for a more convenient way to practice individual parts of the game as well as professional/aspiring competitive and speedrun players looking to test times/results of different solves without the overhead associated with a full game.
 
+## Current state
+
+This project is just getting started! Our official project start date is National Video Game Day 2017.
+
 ## Licensing
 
 This project is being developed as an Open Source project entirely by volunteers. The resulting application will be made freely available to users and all source code made free available to developers/artists/etc.
