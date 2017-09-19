@@ -1,4 +1,4 @@
-Step 0: Play the video game Catherine, published by Atlus, at least enough to get the basic mechanics down.
+Step 0: Play the video game [Catherine](http://catherine.wikia.com/wiki/Catherine_Wiki), published by Atlus, at least enough to get the basic mechanics down.
 
 Step 1: (Optional) Read [The Rapunzel Novel](http://fftranslations.atspace.co.uk/rapunzel/)
 
