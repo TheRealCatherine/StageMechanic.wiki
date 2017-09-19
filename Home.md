@@ -4,39 +4,33 @@ Step 1: (Optional) Read [The Rapunzel Novel](http://fftranslations.atspace.co.uk
 
 Step 2: Join our Discord Chat: https://discord.gg/w7y8u5g
 
-Step 3: Download and install Qt5: https://www.qt.io/download-open-source/ 
+Step 3: Download and install Unity Personal:
 
-Windows:
-
-* Launch Installer
-* Next
-* Fill out form
-* Next
-* Choose an install location. C:\Qt is recommended
-* Under Qt\5.9.1 select: "MinGW 5.3.0 32bit" and "sources"
-* Under Tools select: "MinGW 5.3.0"
-* You can leave anything else checked or optionally uncheck the "msvc" options that might be pre-selected and most of the other preselected items like Qt Puechasing may be unselected if you are trying to save space.
-* Next
-* Agree
-* Next
-* Next
-* Install
-* wait.....
-
-**TODO** platform specific install instructions
+&nbsp;&nbsp;&nbsp;&nbsp;https://store.unity.com/download?ref=personal
 
 Step 4: Install git
 
-**TODO** platform specific instructions
+&nbsp;&nbsp;Windows, Mac:
+
+&nbsp;&nbsp;&nbsp;&nbsp;https://git-scm.com/downloads
+
+&nbsp;&nbsp;Fedora 20:
+
+&nbsp;&nbsp;&nbsp;&nbsp;dnf -y update && dnf -y install git
+
+&nbsp;&nbsp;CentOS 7:
+
+&nbsp;&nbsp;&nbsp;&nbsp;yum -y update && yum -y install git
+
+&nbsp;&nbsp;Ubuntu/Kubuntu/Xubuntu:
+
+&nbsp;&nbsp;&nbsp;&nbsp;sudo apt-get update && sudo apt-get install git
 
 Step 5: Make sure your video card drivers are up to date
 
-**TODO** manufacturer/platform specific instructions
+&nbsp;&nbsp;&nbsp;&nbsp;http://www.nvidia.com/Download/index.aspx
 
 Step 6: Check out the source code
 
-git clone https://github.com/TheRealCatherine/StageMechanic.git
-
-Step 7: Open the project file (StageMechanic.pro) in QtCreator
-
-Step 8: Build&Run
+&nbsp;&nbsp;Using Linux, Mac command line, or git bash on Windows
+&nbsp;&nbsp;&nbsp;&nbsp;git clone https://github.com/TheRealCatherine/StageMechanic.git
