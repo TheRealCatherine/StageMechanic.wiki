@@ -70,11 +70,24 @@ Step 6: Check out the source code
 
 &nbsp;&nbsp;&nbsp;&nbsp;git clone https://github.com/TheRealCatherine/StageMechanic.git
 
-### Resources
+## Resources
 
-If you are completely new to game development, graphic design, music production, etc. but are eager to contribute here are some resources to help get you started.
+If you are completely new to game development, graphic design, music production, etc. but are eager to contribute here are some resources to help you get the skills needed to contribute.
+
+### General
+
+* [CGCookie](https://cgcookie.com/) - $21/mo, professionally developed courses on 3D modeling and game development using Blender 3D and Unity - the two main technologies we are using. Highly recommended.
+
+### Development, coding, and level design
 
 * [Official Unity tutorials](https://unity3d.com/learn/tutorials) - Free tutorials developed by the makers of the game engine we are using.
-* [CGCookie](https://cgcookie.com/) - $21/mo, professionally developed courses on 3D modeling and game development using Blender 3D and Unity. Highly recommended.
+* [Brackeys](https://www.youtube.com/user/Brackeys) - Fast-paced tutorial videos on getting started with Unity
 * [C# 6.0 Pocket Reference](https://www.amazon.com/6-0-Pocket-Reference-Instant-Programmers/dp/1491927410) - Pocket size reference book that gives an overview of the primary development language we are using.
 * [Effective C#](https://www.amazon.com/Effective-Covers-Content-Update-Program/dp/0672337878) - Prefer 3rd edition but 2nd edition is ok.
+
+### Music composition, recording, and production
+
+* [Rocksmith 2014](https://rocksmith.ubisoft.com/rocksmith/en-us/home/) - The fastest way to learn guitar (including bass guitar)
+** [Catherine CDLC for Rocksmith 2014](http://customsforge.com/page/customsforge_rs_2014_cdlc.html/_/pc-enabled-rs-2014-cdlc/lost-r26278) - also search in "Ignition" on that site for Shoji Meguro, many Persona songs are available.
+* [Yousician](http://yousician.com/) - Teaches guitar, bass, piano, and ukulele
+* [Studio One Prime](https://shop.presonus.com/products/studio-one-prods/Studio-One-3-Prime) - Free version of Presonus' excellent digital audio workstation
