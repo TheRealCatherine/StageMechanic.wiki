@@ -95,4 +95,7 @@ If you are completely new to game development, graphic design, music production,
 * [Rocksmith 2014](https://rocksmith.ubisoft.com/rocksmith/en-us/home/) - The fastest way to learn guitar (including bass guitar)
 * [Catherine CDLC for Rocksmith 2014](http://customsforge.com/page/customsforge_rs_2014_cdlc.html/_/pc-enabled-rs-2014-cdlc/lost-r26278) - also search in "Ignition" on that site for Shoji Meguro, many Persona songs are available.
 * [Yousician](http://yousician.com/) - Teaches guitar, bass, piano, and ukulele
-* [Studio One Prime](https://shop.presonus.com/products/studio-one-prods/Studio-One-3-Prime) - Free version of Presonus' excellent digital audio workstation
+* [Studio One Prime](https://shop.presonus.com/products/studio-one-prods/Studio-One-3-Prime) - Free version of Presonus' excellent digital audio workstation/music production software.
+* [Audacity](http://www.audacityteam.org/download/) - Free and simple audio recording/mixing tool.
+* [FL Studio](https://www.image-line.com/flstudio/) - Popular digital audio workstation
+* [Sony Acid Pro](http://www.sonycreativesoftware.com/products/product.asp?pid=383&pageid=119) - Full featured digitial audio workstation/music production software
