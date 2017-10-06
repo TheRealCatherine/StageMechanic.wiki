@@ -21,3 +21,11 @@ We already have code to generate random blocks but we will need to spend some ti
 # Are you using Scrum/TDD/XP/etc?
 
 We are using a form of [Agile Software Development](https://en.wikipedia.org/wiki/Agile_software_development) without too much formality or overhead. We do utilize the Projects and Cards features of GitHub and frequent committers give daily-ish updates in our Discord chat but we don't have formal daily/weekly/etc. meetings or anything.
+
+# What formatting style does your code use?
+
+You must be an old-school C developer ;-) That is mostly up to the author of a class, however we mostly follow standard C# capitalization conventions and rely on MonoDevelop and VisualStudio to auto-format code. Anything reasonably readable is perfectly ok, though formatting within a class should try to follow the same conventions.
+
+# What IDE are your developers using?
+
+Whatever they want so long as there are no license restrictions on the code written using it. We recommend MonoDevelop or VisualStudio, however vim, ecmacs, etc will all work fine.
