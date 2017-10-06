@@ -1,10 +1,7 @@
 # Downloads
 ## Development Builds
 Please note there is no installer for these, just unzip it in a directory and run.
-### Windows 64bit
-* [1 Oct 2017](https://drive.google.com/open?id=0BzdhiV1wzy9cYVZSR0FLNXhTV3M)
-* [29 Sep 2017](https://drive.google.com/open?id=0BzdhiV1wzy9cYVZSR0FLNXhTV3M)
-### Max OS X
-* [29 Sep 2017](https://drive.google.com/open?id=0BzdhiV1wzy9cYVZSR0FLNXhTV3M)
-### Linx 64bit
-* [29 Sep 2017](https://drive.google.com/open?id=0BzdhiV1wzy9cYVZSR0FLNXhTV3M)
+
+Automatically generated builds are currently posted to the #builds channel of our Discord chat. Simply follow this link: https://discord.gg/3RudsWe
+
+These builds are automatically generated for Windows, Mac, and Linux (all 64bit only) any time a developer makes a change to the code.
