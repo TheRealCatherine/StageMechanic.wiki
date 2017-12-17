@@ -22,6 +22,6 @@ Mostly placeholder artwork for different block types:
 
 Its a bit hard to see at this zoom level, but here is a level based on Catherine level 6-4 (easy mode):
 
-![]https://media.discordapp.net/attachments/355547802081820678/391794147876405258/unknown.png?width=71&height=593
+![](https://media.discordapp.net/attachments/355547802081820678/391794147876405258/unknown.png?width=71&height=593)
 
 Even such a large level is around 300kb and loads in under 2 seconds!
