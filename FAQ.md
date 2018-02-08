@@ -8,19 +8,23 @@ Because GitHub has a Cat for a logo.
 
 # Is it OpenSource?
 
-Yes. The source code is BSD 3-clause licensed and artwork is CC0 or CCBY licensed.
+Yes. The source code is BSD 3-clause licensed and artwork is CC0 or CCBY licensed. Note that some 3rd party assets may be under the Free Unity Store Asset license. In general artwork will have the authors name and license as part of the filename and 3rd party content will be in its own folder with any included license information.
+
+# What can I do with it?
+
+Practically anything you want. You can play pre-created stages in it and create your own stages, obviously. You can modify it and distribute your modified version commercially or non-commercially. Note that some 3rd party content has attribution requirements, but all first-party content is BSD and CC0 licensed giving a very great deal of freedom. We have taken care to ensure that no 3rd party content has "share-alike" or GPL-like requirements so that people may freely use this project as the basis of commercial development.
 
 # Does gravity/edge mechanics work like in Catherine?
 
-Not yet! We are focusing on the developing the level editor first. Play Mode will come next, but yes, these things will be supported.
+Yes! Also like in Robo5. We are still working on Pushmo support.
 
 # How will you deal with levels that have random chunks like multiplayer and Babel from Catherine 1?
 
-We already have code to generate random blocks but we will need to spend some time understanding what blocks can spawn under what conditions in those cases. However this is somewhat outside the initial scope of the project, which is testing solves for small sets of blocks rather than mimicking the exact play of any particular level of any particular game.
+We will have a way to specify that a chunk is randomly spawning. This does not yet exist, though. You can, however, create stages that fall in sections as seen in the Stages/Testing/Cathy1/Easy/1-1 With Sections.json stage definition.
 
 # Are you using Scrum/TDD/XP/etc?
 
-We are using a form of [Agile Software Development](https://en.wikipedia.org/wiki/Agile_software_development) without too much formality or overhead. We do utilize the Projects and Cards features of GitHub and frequent committers give daily-ish updates in our Discord chat but we don't have formal daily/weekly/etc. meetings or anything.
+We are using a form of [Agile Software Development](https://en.wikipedia.org/wiki/Agile_software_development) without too much formality or overhead. Frequent committers give constant updates in our Discord chat but we don't have formal daily/weekly/etc. meetings or anything. Regarding TDD we have basically 0 unit tests or other formal tests at the moment - if you think that sucks then you are very welcome to write some! Things are starting to get stable and complex enough where formal testing is more than a time-waster.
 
 # What formatting style does your code use?
 
